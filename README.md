@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sight Assistant (AI-Based Accessibility Assistant)
 
 ## Run it
@@ -15,3 +16,6 @@ The camera only works on HTTPS or localhost. Easiest: deploy to Vercel
 - app/page.js            camera, buttons, speech output, voice commands
 - app/api/analyze/route.js   server route that sends the image to the vision AI (keeps the key hidden)
 - app/globals.css        high-contrast, large-button styling
+=======
+# VisionAid-AI
+>>>>>>> 04017e05218c304bec13921eb6cbe4525fb4f79e
