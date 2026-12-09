@@ -1,8 +1,8 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Sight Assistant',
-  description: 'AI-based accessibility assistant for visually impaired people',
+  title: 'VisionAid AI | Everyday vision companion',
+  description: 'A camera-based accessibility assistant that describes scenes, reads text, and speaks results aloud.',
 };
 
 export const viewport = {

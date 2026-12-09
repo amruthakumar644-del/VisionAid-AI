@@ -1,21 +1,15 @@
-<<<<<<< HEAD
-# Sight Assistant (AI-Based Accessibility Assistant)
+# VisionAid AI
 
-## Run it
-1. Install Node.js 18+ from nodejs.org
-2. In this folder:  `npm install`
-3. Copy `.env.local.example` to `.env.local` and add ONE API key (Anthropic or OpenAI)
-4. `npm run dev` and open http://localhost:3000 in Chrome
-5. Tap Start, allow the camera, then try each button
+VisionAid is a camera-based accessibility assistant. It can describe a scene, read text, identify currency, find common objects, and locate people. Results are shown on screen and read aloud. Voice commands are also available in supported browsers.
 
-## Testing on a phone
-The camera only works on HTTPS or localhost. Easiest: deploy to Vercel
-(add the env variables in the Vercel dashboard), then open the https link on your phone.
+## Run locally
 
-## Files
-- app/page.js            camera, buttons, speech output, voice commands
-- app/api/analyze/route.js   server route that sends the image to the vision AI (keeps the key hidden)
-- app/globals.css        high-contrast, large-button styling
-=======
-# VisionAid-AI
->>>>>>> 04017e05218c304bec13921eb6cbe4525fb4f79e
+1. Install Node.js 18 or later.
+2. Run `npm install` in this folder.
+3. Copy `.env.local.example` to `.env.local` and add an Anthropic or OpenAI API key.
+4. Run `npm run dev` and open [http://localhost:3000](http://localhost:3000).
+5. Allow microphone access when prompted. Press **Start camera** and allow camera access to use the assistant.
+
+Use **Settings** to adjust spoken response speed, volume, and language. Tap **Start voice assistance** once to turn on hands-free commands for the camera, actions, speech settings, and SOS. You can save an emergency contact number in Settings or say “save emergency contact” followed by the digits one at a time. Say “SOS”, then “confirm call” or “cancel”. If the browser does not open the phone app from voice confirmation, use the visible **Open phone app** button. The contact is stored in this browser on this device and is not sent to the app server.
+
+Camera and microphone access require localhost or HTTPS. Keep `.env.local` private; it contains your API key.
